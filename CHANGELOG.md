@@ -2,6 +2,13 @@
 All notable changes to this project will be documented in this file.
 This project adheres to [Semantic Versioning](http://semver.org/).
 
+## [6.1.8](https://github.com/unabandoned/browser-pack/compare/browser-pack-v6.1.7...browser-pack-v6.1.8) (2026-12-25)
+
+
+### Dependencies & maintenance
+
+* ship only runtime files ([#53](https://github.com/unabandoned/browser-pack/issues/53)) ([0e2b087](https://github.com/unabandoned/browser-pack/commit/0e2b087099d0bfe1ceef1c0763c079283a6e8e10))
+
 ## [6.1.7](https://github.com/unabandoned/browser-pack/compare/browser-pack-v6.1.6...browser-pack-v6.1.7) (2026-09-23)
 
 
